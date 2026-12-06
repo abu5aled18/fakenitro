@@ -1,0 +1,7 @@
+{
+  "name": "FakeNitro",
+  "description": "Sends locked emojis and stickers as images",
+  "authors": [{ "name": "abu5aled18" }],
+  "main": "index.js",
+  "hash": "v1"
+}
